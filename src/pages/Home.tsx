@@ -7,7 +7,7 @@ import { getDifficultyLabel } from "@/lib/courseUtils";
 import type { Difficulty } from "@/types/course";
 
 export default function Home() {
-  const { courses, getCoursePercent, allProgress } = useCourseStore();
+  const { courses, getCoursePercent, allProgress, getCourseEstimatedMinutes } = useCourseStore();
   const [searchQuery, setSearchQuery] = useState("");
   const [activeFilter, setActiveFilter] = useState<Difficulty | "all">("all");
 
@@ -212,6 +212,7 @@ export default function Home() {
                           key={course.id}
                           course={course}
                           percent={getCoursePercent(course.id)}
+                          estimatedMinutes={getCourseEstimatedMinutes(course.id)}
                           difficultyColors={difficultyColors}
                           difficultyBgColors={difficultyBgColors}
                         />
@@ -228,6 +229,7 @@ export default function Home() {
                   key={course.id}
                   course={course}
                   percent={getCoursePercent(course.id)}
+                  estimatedMinutes={getCourseEstimatedMinutes(course.id)}
                   difficultyColors={difficultyColors}
                   difficultyBgColors={difficultyBgColors}
                 />
@@ -251,11 +253,13 @@ export default function Home() {
 function CourseCard({
   course,
   percent,
+  estimatedMinutes,
   difficultyColors,
   difficultyBgColors
 }: {
   course: any;
   percent: number;
+  estimatedMinutes: number;
   difficultyColors: Record<string, string>;
   difficultyBgColors: Record<string, string>;
 }) {
@@ -280,8 +284,11 @@ function CourseCard({
         )}>
           {getDifficultyLabel(course.difficulty)}
         </span>
+        <span className="absolute top-3 right-3 px-3 py-1 rounded-full text-xs font-semibold bg-white/90 dark:bg-gray-800/90 text-gray-700 dark:text-gray-200 backdrop-blur-sm shadow-md">
+          约 {estimatedMinutes} 分钟
+        </span>
         {isCompleted && (
-          <div className="absolute top-3 right-3 w-8 h-8 rounded-full bg-green-500 flex items-center justify-center text-white shadow-lg">
+          <div className="absolute top-12 right-3 w-8 h-8 rounded-full bg-green-500 flex items-center justify-center text-white shadow-lg">
             <Star size={16} fill="currentColor" />
           </div>
         )}

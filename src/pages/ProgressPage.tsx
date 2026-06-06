@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 import { getDifficultyLabel } from "@/lib/courseUtils";
 
 export default function ProgressPage() {
-  const { courses, allProgress, getCoursePercent } = useCourseStore();
+  const { courses, allProgress, getCoursePercent, getCompletedMinutes, getRemainingMinutes, getCourseEstimatedMinutes, getTotalCompletedMinutes, getTotalRemainingMinutes } = useCourseStore();
 
   const stats = useMemo(() => {
     const totalCourses = courses.length;
@@ -32,6 +32,9 @@ export default function ProgressPage() {
     );
     const avgScore = scoredSteps > 0 ? Math.round(totalScore / scoredSteps) : 0;
 
+    const totalCompletedMinutes = Math.floor(getTotalCompletedMinutes());
+    const totalRemainingMinutes = Math.ceil(getTotalRemainingMinutes());
+
     return {
       totalCourses,
       completedCourses,
@@ -40,9 +43,11 @@ export default function ProgressPage() {
       totalSteps,
       completedSteps,
       avgScore,
-      completionRate: totalSteps > 0 ? Math.round((completedSteps / totalSteps) * 100) : 0
+      completionRate: totalSteps > 0 ? Math.round((completedSteps / totalSteps) * 100) : 0,
+      totalCompletedMinutes,
+      totalRemainingMinutes
     };
-  }, [courses, allProgress]);
+  }, [courses, allProgress, getTotalCompletedMinutes, getTotalRemainingMinutes]);
 
   const courseProgressList = useMemo(() => {
     return courses.map(course => {
@@ -105,7 +110,7 @@ export default function ProgressPage() {
               </div>
             </div>
 
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
               <div className="bg-white/10 rounded-xl p-4 text-center">
                 <Target size={24} className="mx-auto mb-2 text-white/80" />
                 <div className="text-2xl font-bold">{stats.completionRate}%</div>
@@ -126,6 +131,16 @@ export default function ProgressPage() {
                 <div className="text-2xl font-bold">{stats.completedCourses}</div>
                 <div className="text-xs text-white/70">完成课程</div>
               </div>
+              <div className="bg-white/10 rounded-xl p-4 text-center">
+                <Clock size={24} className="mx-auto mb-2 text-white/80" />
+                <div className="text-2xl font-bold">{stats.totalCompletedMinutes}</div>
+                <div className="text-xs text-white/70">已学分钟</div>
+              </div>
+              <div className="bg-white/10 rounded-xl p-4 text-center">
+                <Clock size={24} className="mx-auto mb-2 text-white/80" />
+                <div className="text-2xl font-bold">{stats.totalRemainingMinutes}</div>
+                <div className="text-xs text-white/70">剩余分钟</div>
+              </div>
             </div>
           </div>
         </div>
@@ -139,50 +154,58 @@ export default function ProgressPage() {
               正在学习 ({inProgressList.length})
             </h2>
             <div className="space-y-3">
-              {inProgressList.map(({ course, progress, percent, lastVisited }) => (
-                <Link
-                  key={course.id}
-                  to={`/course/${course.id}`}
-                  className="block bg-white dark:bg-gray-800 rounded-xl p-4 hover:shadow-lg transition-all border border-gray-100 dark:border-gray-700"
-                >
-                  <div className="flex items-center gap-4">
-                    <img
-                      src={course.coverImage}
-                      alt={course.name}
-                      className="w-16 h-16 rounded-lg object-cover flex-shrink-0"
-                    />
-                    <div className="flex-1 min-w-0">
-                      <div className="flex items-center justify-between mb-1">
-                        <h3 className="font-semibold text-gray-900 dark:text-white truncate">{course.name}</h3>
-                        <span className={cn(
-                          "text-xs px-2 py-0.5 rounded-full flex-shrink-0 ml-2",
-                          course.difficulty === "beginner" ? "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400" :
-                          course.difficulty === "intermediate" ? "bg-yellow-100 text-yellow-700 dark:bg-yellow-900/30 dark:text-yellow-400" :
-                          "bg-red-100 text-red-700 dark:bg-red-900/30 dark:text-red-400"
-                        )}>
-                          {getDifficultyLabel(course.difficulty)}
-                        </span>
-                      </div>
-                      <div className="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400 mb-2">
-                        <span>上次学习: {formatDate(lastVisited)}</span>
-                        <span>•</span>
-                        <span>{progress?.steps.filter(s => s.completed).length || 0}/{course.steps.length} 步骤</span>
-                      </div>
-                      <div className="flex items-center gap-3">
-                        <div className="flex-1 h-2 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
-                          <div
-                            className="h-full bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full transition-all"
-                            style={{ width: `${percent}%` }}
-                          />
+              {inProgressList.map(({ course, progress, percent, lastVisited }) => {
+                const completedMinutes = getCompletedMinutes(course.id);
+                const remainingMinutes = getRemainingMinutes(course.id);
+                return (
+                  <Link
+                    key={course.id}
+                    to={`/course/${course.id}`}
+                    className="block bg-white dark:bg-gray-800 rounded-xl p-4 hover:shadow-lg transition-all border border-gray-100 dark:border-gray-700"
+                  >
+                    <div className="flex items-center gap-4">
+                      <img
+                        src={course.coverImage}
+                        alt={course.name}
+                        className="w-16 h-16 rounded-lg object-cover flex-shrink-0"
+                      />
+                      <div className="flex-1 min-w-0">
+                        <div className="flex items-center justify-between mb-1">
+                          <h3 className="font-semibold text-gray-900 dark:text-white truncate">{course.name}</h3>
+                          <span className={cn(
+                            "text-xs px-2 py-0.5 rounded-full flex-shrink-0 ml-2",
+                            course.difficulty === "beginner" ? "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400" :
+                            course.difficulty === "intermediate" ? "bg-yellow-100 text-yellow-700 dark:bg-yellow-900/30 dark:text-yellow-400" :
+                            "bg-red-100 text-red-700 dark:bg-red-900/30 dark:text-red-400"
+                          )}>
+                            {getDifficultyLabel(course.difficulty)}
+                          </span>
                         </div>
-                        <span className="text-sm font-semibold text-blue-600 dark:text-blue-400 flex-shrink-0">
-                          {percent}%
-                        </span>
+                        <div className="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400 mb-2">
+                          <span>上次学习: {formatDate(lastVisited)}</span>
+                          <span>•</span>
+                          <span>{progress?.steps.filter(s => s.completed).length || 0}/{course.steps.length} 步骤</span>
+                          <span>•</span>
+                          <span className="text-green-600 dark:text-green-400">已学 {completedMinutes} 分钟</span>
+                          <span>•</span>
+                          <span className="text-orange-600 dark:text-orange-400">剩余 {remainingMinutes} 分钟</span>
+                        </div>
+                        <div className="flex items-center gap-3">
+                          <div className="flex-1 h-2 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
+                            <div
+                              className="h-full bg-gradient-to-r from-blue-500 to-indigo-500 rounded-full transition-all"
+                              style={{ width: `${percent}%` }}
+                            />
+                          </div>
+                          <span className="text-sm font-semibold text-blue-600 dark:text-blue-400 flex-shrink-0">
+                            {percent}%
+                          </span>
+                        </div>
                       </div>
                     </div>
-                  </div>
-                </Link>
-              ))}
+                  </Link>
+                );
+              })}
             </div>
           </section>
         )}
@@ -194,35 +217,38 @@ export default function ProgressPage() {
               已完成 ({completedList.length})
             </h2>
             <div className="grid sm:grid-cols-2 gap-3">
-              {completedList.map(({ course, lastVisited }) => (
-                <Link
-                  key={course.id}
-                  to={`/course/${course.id}`}
-                  className="block bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-950/30 dark:to-emerald-950/30 rounded-xl p-4 hover:shadow-lg transition-all border border-green-200 dark:border-green-800"
-                >
-                  <div className="flex items-center gap-3">
-                    <div className="relative">
-                      <img
-                        src={course.coverImage}
-                        alt={course.name}
-                        className="w-14 h-14 rounded-lg object-cover"
-                      />
-                      <div className="absolute -top-1 -right-1 w-6 h-6 bg-green-500 rounded-full flex items-center justify-center text-white shadow-lg">
-                        <Star size={12} fill="currentColor" />
+              {completedList.map(({ course, lastVisited }) => {
+                const totalMinutes = getCourseEstimatedMinutes(course.id);
+                return (
+                  <Link
+                    key={course.id}
+                    to={`/course/${course.id}`}
+                    className="block bg-gradient-to-br from-green-50 to-emerald-50 dark:from-green-950/30 dark:to-emerald-950/30 rounded-xl p-4 hover:shadow-lg transition-all border border-green-200 dark:border-green-800"
+                  >
+                    <div className="flex items-center gap-3">
+                      <div className="relative">
+                        <img
+                          src={course.coverImage}
+                          alt={course.name}
+                          className="w-14 h-14 rounded-lg object-cover"
+                        />
+                        <div className="absolute -top-1 -right-1 w-6 h-6 bg-green-500 rounded-full flex items-center justify-center text-white shadow-lg">
+                          <Star size={12} fill="currentColor" />
+                        </div>
+                      </div>
+                      <div className="flex-1 min-w-0">
+                        <h3 className="font-semibold text-gray-900 dark:text-white truncate">{course.name}</h3>
+                        <p className="text-xs text-gray-500 dark:text-gray-400">
+                          完成于 {formatDate(lastVisited)} • 共 {totalMinutes} 分钟
+                        </p>
+                        <div className="flex items-center gap-1 mt-1">
+                          <span className="text-green-600 dark:text-green-400 text-sm font-semibold">100% 完成</span>
+                        </div>
                       </div>
                     </div>
-                    <div className="flex-1 min-w-0">
-                      <h3 className="font-semibold text-gray-900 dark:text-white truncate">{course.name}</h3>
-                      <p className="text-xs text-gray-500 dark:text-gray-400">
-                        完成于 {formatDate(lastVisited)}
-                      </p>
-                      <div className="flex items-center gap-1 mt-1">
-                        <span className="text-green-600 dark:text-green-400 text-sm font-semibold">100% 完成</span>
-                      </div>
-                    </div>
-                  </div>
-                </Link>
-              ))}
+                  </Link>
+                );
+              })}
             </div>
           </section>
         )}
@@ -234,32 +260,40 @@ export default function ProgressPage() {
               未开始 ({notStartedList.length})
             </h2>
             <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-3">
-              {notStartedList.map(({ course }) => (
-                <Link
-                  key={course.id}
-                  to={`/course/${course.id}`}
-                  className="block bg-white dark:bg-gray-800 rounded-xl p-3 hover:shadow-lg transition-all border border-gray-100 dark:border-gray-700 opacity-80 hover:opacity-100"
-                >
-                  <div className="flex items-center gap-3">
-                    <img
-                      src={course.coverImage}
-                      alt={course.name}
-                      className="w-12 h-12 rounded-lg object-cover flex-shrink-0"
-                    />
-                    <div className="flex-1 min-w-0">
-                      <h3 className="font-medium text-gray-900 dark:text-white text-sm truncate">{course.name}</h3>
-                      <span className={cn(
-                        "text-xs px-2 py-0.5 rounded-full",
-                        course.difficulty === "beginner" ? "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400" :
-                        course.difficulty === "intermediate" ? "bg-yellow-100 text-yellow-700 dark:bg-yellow-900/30 dark:text-yellow-400" :
-                        "bg-red-100 text-red-700 dark:bg-red-900/30 dark:text-red-400"
-                      )}>
-                        {getDifficultyLabel(course.difficulty)}
-                      </span>
+              {notStartedList.map(({ course }) => {
+                const estimatedMinutes = getCourseEstimatedMinutes(course.id);
+                return (
+                  <Link
+                    key={course.id}
+                    to={`/course/${course.id}`}
+                    className="block bg-white dark:bg-gray-800 rounded-xl p-3 hover:shadow-lg transition-all border border-gray-100 dark:border-gray-700 opacity-80 hover:opacity-100"
+                  >
+                    <div className="flex items-center gap-3">
+                      <img
+                        src={course.coverImage}
+                        alt={course.name}
+                        className="w-12 h-12 rounded-lg object-cover flex-shrink-0"
+                      />
+                      <div className="flex-1 min-w-0">
+                        <h3 className="font-medium text-gray-900 dark:text-white text-sm truncate">{course.name}</h3>
+                        <div className="flex items-center gap-2 mt-1">
+                          <span className={cn(
+                            "text-xs px-2 py-0.5 rounded-full",
+                            course.difficulty === "beginner" ? "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400" :
+                            course.difficulty === "intermediate" ? "bg-yellow-100 text-yellow-700 dark:bg-yellow-900/30 dark:text-yellow-400" :
+                            "bg-red-100 text-red-700 dark:bg-red-900/30 dark:text-red-400"
+                          )}>
+                            {getDifficultyLabel(course.difficulty)}
+                          </span>
+                          <span className="text-xs text-gray-500 dark:text-gray-400">
+                            约 {estimatedMinutes} 分钟
+                          </span>
+                        </div>
+                      </div>
                     </div>
-                  </div>
-                </Link>
-              ))}
+                  </Link>
+                );
+              })}
             </div>
           </section>
         )}

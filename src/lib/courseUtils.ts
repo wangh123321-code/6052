@@ -241,3 +241,29 @@ export function getResultLabel(result: PracticeResult): string {
   };
   return labels[result];
 }
+
+export function getStepEstimatedDuration(step: Step): number {
+  const animationDuration = step.animationFrames.reduce((sum, frame) => sum + frame.duration, 0);
+  return animationDuration + 30000;
+}
+
+export function getCourseEstimatedDuration(course: Course): number {
+  return course.steps.reduce((sum, step) => sum + getStepEstimatedDuration(step), 0);
+}
+
+export function getCompletedDuration(course: Course, progress: CourseProgress): number {
+  const completedStepIds = progress.steps.filter(s => s.completed).map(s => s.stepId);
+  return course.steps
+    .filter(step => completedStepIds.includes(step.id))
+    .reduce((sum, step) => sum + getStepEstimatedDuration(step), 0);
+}
+
+export function getRemainingDuration(course: Course, progress: CourseProgress): number {
+  const total = getCourseEstimatedDuration(course);
+  const completed = getCompletedDuration(course, progress);
+  return Math.max(0, total - completed);
+}
+
+export function formatDurationMinutes(ms: number): number {
+  return Math.ceil(ms / 60000);
+}

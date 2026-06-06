@@ -9,7 +9,11 @@ import {
   updateStepProgress,
   setCurrentStep,
   getCourseCompletionPercent,
-  isStepUnlocked
+  isStepUnlocked,
+  getCourseEstimatedDuration,
+  getCompletedDuration,
+  getRemainingDuration,
+  formatDurationMinutes
 } from "@/lib/courseUtils";
 
 interface CourseState {
@@ -31,6 +35,12 @@ interface CourseState {
   isCurrentStepUnlocked: (course: Course, stepIndex: number) => boolean;
   canGoToNextStep: () => boolean;
   loadProgress: () => void;
+  getCourseEstimatedMinutes: (courseId: string) => number;
+  getCompletedMinutes: (courseId: string) => number;
+  getRemainingMinutes: (courseId: string) => number;
+  getTotalCompletedMinutes: () => number;
+  getTotalRemainingMinutes: () => number;
+  getTotalEstimatedMinutes: () => number;
 }
 
 const allCourses: Course[] = [...part1, ...part2, ...part3] as Course[];
@@ -162,5 +172,50 @@ export const useCourseStore = create<CourseState>((set, get) => ({
 
   loadProgress: () => {
     set({ allProgress: loadAllProgress() });
+  },
+
+  getCourseEstimatedMinutes: (courseId: string) => {
+    const course = get().courses.find(c => c.id === courseId);
+    if (!course) return 0;
+    return formatDurationMinutes(getCourseEstimatedDuration(course));
+  },
+
+  getCompletedMinutes: (courseId: string) => {
+    const course = get().courses.find(c => c.id === courseId);
+    const progress = get().allProgress[courseId];
+    if (!course || !progress) return 0;
+    return formatDurationMinutes(getCompletedDuration(course, progress));
+  },
+
+  getRemainingMinutes: (courseId: string) => {
+    const course = get().courses.find(c => c.id === courseId);
+    const progress = get().allProgress[courseId];
+    if (!course || !progress) return 0;
+    return formatDurationMinutes(getRemainingDuration(course, progress));
+  },
+
+  getTotalCompletedMinutes: () => {
+    const { courses, allProgress } = get();
+    return courses.reduce((total, course) => {
+      const progress = allProgress[course.id];
+      if (!progress) return total;
+      return total + getCompletedDuration(course, progress);
+    }, 0) / 60000;
+  },
+
+  getTotalRemainingMinutes: () => {
+    const { courses, allProgress } = get();
+    return courses.reduce((total, course) => {
+      const progress = allProgress[course.id];
+      if (!progress) return total + getCourseEstimatedDuration(course);
+      return total + getRemainingDuration(course, progress);
+    }, 0) / 60000;
+  },
+
+  getTotalEstimatedMinutes: () => {
+    const { courses } = get();
+    return courses.reduce((total, course) => {
+      return total + getCourseEstimatedDuration(course);
+    }, 0) / 60000;
   }
 }));
