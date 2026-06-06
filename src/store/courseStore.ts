@@ -24,6 +24,7 @@ interface CourseState {
   togglePlaying: (playing: boolean) => void;
   setGestureResult: (result: GestureEvaluation | null) => void;
   getCourseById: (id: string) => Course | undefined;
+  getCourseByIdSafe: (id: string) => Course;
   getCourseProgress: (courseId: string) => CourseProgress;
   completeStep: (stepId: string, practiceScore?: number) => void;
   getCoursePercent: (courseId: string) => number;
@@ -43,7 +44,12 @@ export const useCourseStore = create<CourseState>((set, get) => ({
   gestureResult: null,
 
   setCurrentCourse: (courseId: string) => {
-    const progress = initCourseProgress(get().courses.find(c => c.id === courseId)!);
+    const course = get().courses.find(c => c.id === courseId);
+    if (!course) {
+      console.warn(`Course with id "${courseId}" not found`);
+      return;
+    }
+    const progress = initCourseProgress(course);
     set({
       currentCourseId: courseId,
       currentStepIndex: progress.currentStepIndex
@@ -51,11 +57,22 @@ export const useCourseStore = create<CourseState>((set, get) => ({
   },
 
   setCurrentStepIndex: (index: number) => {
-    const { currentCourseId } = get();
-    if (currentCourseId) {
-      setCurrentStep(currentCourseId, index);
-      set({ currentStepIndex: index, gestureResult: null });
+    const { currentCourseId, courses } = get();
+    if (!currentCourseId) {
+      console.warn("No course selected, cannot set step index");
+      return;
     }
+    const course = courses.find(c => c.id === currentCourseId);
+    if (!course) {
+      console.warn(`Course with id "${currentCourseId}" not found`);
+      return;
+    }
+    if (index < 0 || index >= course.steps.length) {
+      console.warn(`Step index ${index} out of bounds for course "${currentCourseId}"`);
+      return;
+    }
+    setCurrentStep(currentCourseId, index);
+    set({ currentStepIndex: index, gestureResult: null });
   },
 
   togglePlaying: (playing: boolean) => {
@@ -68,6 +85,22 @@ export const useCourseStore = create<CourseState>((set, get) => ({
 
   getCourseById: (id: string) => {
     return get().courses.find(c => c.id === id);
+  },
+
+  getCourseByIdSafe: (id: string) => {
+    const course = get().courses.find(c => c.id === id);
+    if (!course) {
+      console.warn(`Course with id "${id}" not found, returning empty course`);
+      return {
+        id,
+        name: "未知课程",
+        difficulty: "beginner" as Difficulty,
+        description: "课程信息不存在",
+        coverImage: "",
+        steps: []
+      };
+    }
+    return course;
   },
 
   getCourseProgress: (courseId: string) => {
