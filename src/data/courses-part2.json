@@ -1,0 +1,1996 @@
+[
+  {
+    "id": "intermediate-chuanghua",
+    "name": "窗花剪纸",
+    "difficulty": "intermediate",
+    "description": "学习传统四折法制作精美窗花，掌握多折对称剪裁的核心理念，创作出富有节日气氛的窗花作品。",
+    "coverImage": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E4%B8%AD%E5%9B%BD%E7%AA%97%E8%8A%B1%E5%89%AA%E7%BA%B8%E7%BA%A2%E8%89%B2%E4%BC%A0%E7%BB%9F%E5%9B%9B%E6%8A%98%E6%B3%95&image_size=square",
+    "steps": [
+      {
+        "id": "chuanghua-1",
+        "order": 1,
+        "title": "准备正方形红纸",
+        "instruction": "取一张正方形红纸，正面朝下平铺在桌面上，确保纸张平整无褶皱。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><line x1='100' y1='20' x2='100' y2='180' stroke='#fff' stroke-dasharray='5,5'/><line x1='20' y1='100' x2='180' y2='100' stroke='#fff' stroke-dasharray='5,5'/></svg>",
+            "duration": 2200
+          }
+        ]
+      },
+      {
+        "id": "chuanghua-2",
+        "order": 2,
+        "title": "左右对折",
+        "instruction": "将红纸从左到右对折，边缘对齐，用手指压实折痕。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><line x1='100' y1='20' x2='100' y2='180' stroke='#fff' stroke-width='2'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/></svg>",
+            "duration": 2200
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><line x1='100' y1='20' x2='100' y2='180' stroke='#fff' stroke-width='2'/></svg>",
+            "duration": 1800
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.1,
+              "y": 0.3
+            },
+            {
+              "x": 0.3,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.3
+            },
+            {
+              "x": 0.7,
+              "y": 0.3
+            },
+            {
+              "x": 0.9,
+              "y": 0.3
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "chuanghua-3",
+        "order": 3,
+        "title": "上下再对折",
+        "instruction": "将已对折的纸再上下对折一次，形成四层小方形，这是四折法的关键。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><line x1='20' y1='100' x2='100' y2='100' stroke='#fff' stroke-width='2'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='80' fill='#922b21' stroke='#7b241c' stroke-width='2'/></svg>",
+            "duration": 2200
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.1,
+              "y": 0.2
+            },
+            {
+              "x": 0.3,
+              "y": 0.2
+            },
+            {
+              "x": 0.5,
+              "y": 0.2
+            },
+            {
+              "x": 0.7,
+              "y": 0.2
+            },
+            {
+              "x": 0.9,
+              "y": 0.2
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "chuanghua-4",
+        "order": 4,
+        "title": "剪出窗花图案",
+        "instruction": "在折叠后的小方形上剪出弧形和三角形的组合镂空，注意保留中心连接部分。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='80' fill='#922b21' stroke='#7b241c' stroke-width='2'/><path d='M30,30 L60,30 L45,50 Z' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/><path d='M70,40 A12,12 0 0,1 70,65' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/></svg>",
+            "duration": 2200
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='80' fill='#922b21' stroke='#7b241c' stroke-width='2'/><path d='M30,30 L60,30 L45,50 Z' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/><path d='M70,40 A12,12 0 0,1 70,65' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/></svg>",
+            "duration": 2200
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='80' fill='#922b21' stroke='#7b241c' stroke-width='2'/><path d='M30,30 L60,30 L45,50 Z' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/><path d='M70,40 A12,12 0 0,1 70,65' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/><rect x='35' y='60' width='15' height='10' fill='#e74c3c' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.2
+            },
+            {
+              "x": 0.35,
+              "y": 0.15
+            },
+            {
+              "x": 0.3,
+              "y": 0.3
+            },
+            {
+              "x": 0.45,
+              "y": 0.35
+            },
+            {
+              "x": 0.2,
+              "y": 0.25
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "chuanghua-5",
+        "order": 5,
+        "title": "展开窗花",
+        "instruction": "小心逐层展开纸张，一幅四折对称的传统窗花图案呈现眼前。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='80' fill='#922b21' stroke='#7b241c' stroke-width='2'/><path d='M30,30 L60,30 L45,50 Z' fill='#e74c3c' stroke='#fff' stroke-width='1'/><path d='M70,40 A12,12 0 0,1 70,65' fill='#e74c3c' stroke='#fff' stroke-width='1'/><rect x='35' y='60' width='15' height='10' fill='#e74c3c' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><path d='M30,30 L60,30 L45,50 Z M140,30 L170,30 L155,50 Z' fill='#fff' stroke='#c0392b' stroke-width='1'/><path d='M30,140 L60,140 L45,160 Z M140,140 L170,140 L155,160 Z' fill='#fff' stroke='#c0392b' stroke-width='1'/><circle cx='100' cy='100' r='8' fill='#fff'/></svg>",
+            "duration": 3000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intermediate-shuangxi",
+    "name": "双喜字",
+    "difficulty": "intermediate",
+    "description": "学习连续双喜字的折叠与剪裁技法，掌握喜字笔画的规律与连接方式，剪出规范的双喜图案。",
+    "coverImage": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E5%89%AA%E7%BA%B8%E5%8F%8C%E5%96%9C%E5%AD%97%E7%BA%A2%E8%89%B2%E4%BC%A0%E7%BB%9F%E5%89%AA%E8%A3%81&image_size=square",
+    "steps": [
+      {
+        "id": "shuangxi-1",
+        "order": 1,
+        "title": "准备长方形红纸",
+        "instruction": "取一张长方形红纸，横向放置在桌面上，双喜字需要较长的纸张比例。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='10' y='30' width='180' height='140' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='10' y='30' width='180' height='140' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><line x1='100' y1='30' x2='100' y2='170' stroke='#fff' stroke-dasharray='5,5'/></svg>",
+            "duration": 2000
+          }
+        ]
+      },
+      {
+        "id": "shuangxi-2",
+        "order": 2,
+        "title": "对折红纸",
+        "instruction": "将红纸左右对折，使两条长边对齐，压实折痕。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='10' y='30' width='90' height='140' fill='#c0392b' stroke='#922b21' stroke-width='2'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='10' y='30' width='90' height='140' fill='#c0392b' stroke='#922b21' stroke-width='2'/><line x1='100' y1='30' x2='100' y2='170' stroke='#fff' stroke-width='2'/></svg>",
+            "duration": 1800
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.1,
+              "y": 0.4
+            },
+            {
+              "x": 0.3,
+              "y": 0.4
+            },
+            {
+              "x": 0.5,
+              "y": 0.4
+            },
+            {
+              "x": 0.7,
+              "y": 0.4
+            },
+            {
+              "x": 0.9,
+              "y": 0.4
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "shuangxi-3",
+        "order": 3,
+        "title": "剪出上半喜字",
+        "instruction": "沿折痕一侧剪出喜字上半部分的横竖笔画，注意口字的方形结构。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='10' y='30' width='90' height='140' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M20,45 L80,45 L80,55 L55,55 L55,70 L80,70 L80,80 L20,80 Z' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='10' y='30' width='90' height='140' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M20,45 L80,45 L80,55 L55,55 L55,70 L80,70 L80,80 L20,80 Z' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.1,
+              "y": 0.22
+            },
+            {
+              "x": 0.4,
+              "y": 0.22
+            },
+            {
+              "x": 0.4,
+              "y": 0.32
+            },
+            {
+              "x": 0.25,
+              "y": 0.32
+            },
+            {
+              "x": 0.1,
+              "y": 0.32
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "shuangxi-4",
+        "order": 4,
+        "title": "剪出下半喜字",
+        "instruction": "继续剪出喜字下半部分，两个喜字上下相连形成双喜。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='10' y='30' width='90' height='140' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M20,45 L80,45 L80,55 L55,55 L55,70 L80,70 L80,80 L20,80 Z' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/><path d='M20,90 L80,90 L80,100 L55,100 L55,115 L80,115 L80,125 L20,125 Z' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='10' y='30' width='90' height='140' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M20,45 L80,45 L80,55 L55,55 L55,70 L80,70 L80,80 L20,80 Z' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/><path d='M20,90 L80,90 L80,100 L55,100 L55,115 L80,115 L80,125 L20,125 Z' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.1,
+              "y": 0.45
+            },
+            {
+              "x": 0.4,
+              "y": 0.45
+            },
+            {
+              "x": 0.4,
+              "y": 0.55
+            },
+            {
+              "x": 0.25,
+              "y": 0.55
+            },
+            {
+              "x": 0.1,
+              "y": 0.55
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "shuangxi-5",
+        "order": 5,
+        "title": "展开双喜",
+        "instruction": "小心展开对折的红纸，完整的双喜字呈现在眼前，两个喜字左右对称相连。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='10' y='30' width='90' height='140' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M20,45 L80,45 L80,55 L55,55 L55,70 L80,70 L80,80 L20,80 Z' fill='#e74c3c' stroke='#fff' stroke-width='1'/><path d='M20,90 L80,90 L80,100 L55,100 L55,115 L80,115 L80,125 L20,125 Z' fill='#e74c3c' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='10' y='30' width='180' height='140' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><path d='M20,45 L80,45 L80,55 L55,55 L55,70 L80,70 L80,80 L20,80 Z M120,45 L180,45 L180,55 L145,55 L145,70 L180,70 L180,80 L120,80 Z' fill='#fff' stroke='#c0392b' stroke-width='1'/><path d='M20,90 L80,90 L80,100 L55,100 L55,115 L80,115 L80,125 L20,125 Z M120,90 L180,90 L180,100 L145,100 L145,115 L180,115 L180,125 L120,125 Z' fill='#fff' stroke='#c0392b' stroke-width='1'/></svg>",
+            "duration": 3000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intermediate-meihua",
+    "name": "梅花剪纸",
+    "difficulty": "intermediate",
+    "description": "学习五折法制作梅花图案，掌握奇数折法的技巧，剪出五瓣梅花的优雅形态。",
+    "coverImage": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E5%89%AA%E7%BA%B8%E6%A2%85%E8%8A%B1%E4%BA%94%E7%93%A3%E7%BA%A2%E8%89%B2%E4%BC%A0%E7%BB%9F&image_size=square",
+    "steps": [
+      {
+        "id": "meihua-1",
+        "order": 1,
+        "title": "准备圆形红纸",
+        "instruction": "取一张圆形红纸，平铺桌面。圆形纸便于五折法操作。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><circle cx='100' cy='100' r='80' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><circle cx='100' cy='100' r='80' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><line x1='100' y1='20' x2='100' y2='180' stroke='#fff' stroke-dasharray='5,5'/></svg>",
+            "duration": 2200
+          }
+        ]
+      },
+      {
+        "id": "meihua-2",
+        "order": 2,
+        "title": "对折成半圆",
+        "instruction": "将圆形纸对折成半圆形，压实折痕。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M20,100 A80,80 0 0,1 180,100 Z' fill='#c0392b' stroke='#922b21' stroke-width='2'/></svg>",
+            "duration": 2000
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.1,
+              "y": 0.5
+            },
+            {
+              "x": 0.3,
+              "y": 0.5
+            },
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.5
+            },
+            {
+              "x": 0.9,
+              "y": 0.5
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "meihua-3",
+        "order": 3,
+        "title": "五折折叠",
+        "instruction": "将半圆沿五等分线折叠，先找到72度的折线位置，再依次折叠成五层扇形。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M20,100 A80,80 0 0,1 180,100 Z' fill='#c0392b' stroke='#922b21' stroke-width='2'/><line x1='100' y1='100' x2='55' y2='30' stroke='#fff' stroke-dasharray='4,3' stroke-width='1.5'/></svg>",
+            "duration": 2200
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L55,30 A80,80 0 0,1 100,20 Z' fill='#922b21' stroke='#7b241c' stroke-width='2'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.25,
+              "y": 0.2
+            },
+            {
+              "x": 0.3,
+              "y": 0.15
+            },
+            {
+              "x": 0.4,
+              "y": 0.1
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "meihua-4",
+        "order": 4,
+        "title": "剪出花瓣形状",
+        "instruction": "在折叠后的扇形边缘剪出圆弧形花瓣轮廓，再在中间剪出小圆作为花蕊。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L55,30 A80,80 0 0,1 100,20 Z' fill='#922b21' stroke='#7b241c' stroke-width='2'/><path d='M70,40 Q85,25 95,45' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/></svg>",
+            "duration": 2200
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L55,30 A80,80 0 0,1 100,20 Z' fill='#922b21' stroke='#7b241c' stroke-width='2'/><path d='M70,40 Q85,25 95,45' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/></svg>",
+            "duration": 2200
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L55,30 A80,80 0 0,1 100,20 Z' fill='#922b21' stroke='#7b241c' stroke-width='2'/><path d='M70,40 Q85,25 95,45' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/><circle cx='85' cy='70' r='6' fill='#e74c3c' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.2
+            },
+            {
+              "x": 0.42,
+              "y": 0.12
+            },
+            {
+              "x": 0.5,
+              "y": 0.18
+            },
+            {
+              "x": 0.45,
+              "y": 0.25
+            },
+            {
+              "x": 0.38,
+              "y": 0.22
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "meihua-5",
+        "order": 5,
+        "title": "展开梅花",
+        "instruction": "小心展开五折的纸张，一朵五瓣梅花图案优雅呈现，中间花蕊清晰可见。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L55,30 A80,80 0 0,1 100,20 Z' fill='#922b21' stroke='#7b241c' stroke-width='2'/><path d='M70,40 Q85,25 95,45' fill='#e74c3c' stroke='#fff' stroke-width='1'/><circle cx='85' cy='70' r='6' fill='#e74c3c' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><circle cx='100' cy='100' r='80' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><circle cx='100' cy='100' r='10' fill='#fff'/><ellipse cx='100' cy='45' rx='18' ry='28' fill='#fff'/><ellipse cx='152' cy='78' rx='18' ry='28' fill='#fff' transform='rotate(72 152 78)'/><ellipse cx='132' cy='140' rx='18' ry='28' fill='#fff' transform='rotate(144 132 140)'/><ellipse cx='68' cy='140' rx='18' ry='28' fill='#fff' transform='rotate(216 68 140)'/><ellipse cx='48' cy='78' rx='18' ry='28' fill='#fff' transform='rotate(288 48 78)'/></svg>",
+            "duration": 3500
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intermediate-yuyan",
+    "name": "鱼跃龙门",
+    "difficulty": "intermediate",
+    "description": "学习对称剪法制作鱼形图案，掌握弧线与曲线的组合剪裁，创作寓意吉祥的鱼跃龙门。",
+    "coverImage": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E5%89%AA%E7%BA%B8%E9%B1%BC%E8%B7%83%E9%BE%99%E9%97%A8%E7%BA%A2%E8%89%B2%E5%AF%B9%E7%A7%B0&image_size=square",
+    "steps": [
+      {
+        "id": "yuyan-1",
+        "order": 1,
+        "title": "准备红纸",
+        "instruction": "取一张正方形红纸，正面朝下放置在桌面上。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><line x1='100' y1='20' x2='100' y2='180' stroke='#fff' stroke-dasharray='5,5'/></svg>",
+            "duration": 2000
+          }
+        ]
+      },
+      {
+        "id": "yuyan-2",
+        "order": 2,
+        "title": "左右对折",
+        "instruction": "将红纸左右对折，鱼形图案使用对称剪法。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/></svg>",
+            "duration": 2000
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.1,
+              "y": 0.5
+            },
+            {
+              "x": 0.3,
+              "y": 0.5
+            },
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.5
+            },
+            {
+              "x": 0.9,
+              "y": 0.5
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "yuyan-3",
+        "order": 3,
+        "title": "剪出鱼身轮廓",
+        "instruction": "沿折痕一侧剪出鱼的身体轮廓，包括鱼头弧线、鱼腹曲线和鱼尾分叉。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,60 Q70,50 45,70 Q30,90 35,110 Q40,130 55,140 L100,130 Z' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,60 Q70,50 45,70 Q30,90 35,110 Q40,130 55,140 L100,130 Z' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.3
+            },
+            {
+              "x": 0.35,
+              "y": 0.28
+            },
+            {
+              "x": 0.22,
+              "y": 0.4
+            },
+            {
+              "x": 0.25,
+              "y": 0.55
+            },
+            {
+              "x": 0.5,
+              "y": 0.65
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "yuyan-4",
+        "order": 4,
+        "title": "剪出鱼尾和鱼鳞",
+        "instruction": "在鱼身底部剪出分叉鱼尾，并在鱼身上剪出弧形鱼鳞纹。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,60 Q70,50 45,70 Q30,90 35,110 Q40,130 55,140 L100,130 Z' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/><path d='M55,140 Q65,155 80,160 M55,140 Q50,155 40,160' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/></svg>",
+            "duration": 2200
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,60 Q70,50 45,70 Q30,90 35,110 Q40,130 55,140 L100,130 Z' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/><path d='M55,140 Q65,155 80,160 M55,140 Q50,155 40,160' fill='none' stroke='#fff' stroke-width='1.5'/><path d='M65,80 Q75,85 80,95' fill='none' stroke='#fff' stroke-width='1'/><path d='M60,100 Q70,105 75,115' fill='none' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.7
+            },
+            {
+              "x": 0.35,
+              "y": 0.78
+            },
+            {
+              "x": 0.4,
+              "y": 0.8
+            },
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.2,
+              "y": 0.8
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "yuyan-5",
+        "order": 5,
+        "title": "剪出鱼眼",
+        "instruction": "在鱼头位置剪出圆形鱼眼，完成鱼的细节。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,60 Q70,50 45,70 Q30,90 35,110 Q40,130 55,140 L100,130 Z' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/><path d='M55,140 Q65,155 80,160 M55,140 Q50,155 40,160' fill='none' stroke='#fff' stroke-width='1.5'/><circle cx='60' cy='75' r='8' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/></svg>",
+            "duration": 2200
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,60 Q70,50 45,70 Q30,90 35,110 Q40,130 55,140 L100,130 Z' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/><path d='M55,140 Q65,155 80,160 M55,140 Q50,155 40,160' fill='none' stroke='#fff' stroke-width='1.5'/><circle cx='60' cy='75' r='8' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/></svg>",
+            "duration": 2200
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.35
+            },
+            {
+              "x": 0.35,
+              "y": 0.33
+            },
+            {
+              "x": 0.35,
+              "y": 0.38
+            },
+            {
+              "x": 0.3,
+              "y": 0.4
+            },
+            {
+              "x": 0.28,
+              "y": 0.37
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "yuyan-6",
+        "order": 6,
+        "title": "展开鱼跃龙门",
+        "instruction": "小心展开对折的红纸，一条对称的鱼跃龙门图案完整呈现。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><path d='M100,60 Q70,50 45,70 Q30,90 35,110 Q40,130 55,140 L100,130 Z M100,60 Q130,50 155,70 Q170,90 165,110 Q160,130 145,140 L100,130 Z' fill='#fff' stroke='#c0392b' stroke-width='1'/><circle cx='60' cy='75' r='8' fill='#e74c3c' stroke='#c0392b' stroke-width='1'/><circle cx='140' cy='75' r='8' fill='#e74c3c' stroke='#c0392b' stroke-width='1'/><path d='M55,140 Q65,155 80,160 M55,140 Q50,155 40,160 M145,140 Q135,155 120,160 M145,140 Q150,155 160,160' fill='none' stroke='#fff' stroke-width='1.5'/></svg>",
+            "duration": 3000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intermediate-fuqi",
+    "name": "福字剪纸",
+    "difficulty": "intermediate",
+    "description": "学习用折叠剪法制作福字图案，掌握汉字剪纸的笔画规划与连接技巧。",
+    "coverImage": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E5%89%AA%E7%BA%B8%E7%A6%8F%E5%AD%97%E7%BA%A2%E8%89%B2%E4%BC%A0%E7%BB%9F%E6%8A%98%E5%8F%A0&image_size=square",
+    "steps": [
+      {
+        "id": "fuqi-1",
+        "order": 1,
+        "title": "准备正方形红纸",
+        "instruction": "取一张正方形红纸，正面朝下放置在桌面上。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><line x1='100' y1='20' x2='100' y2='180' stroke='#fff' stroke-dasharray='5,5'/></svg>",
+            "duration": 2000
+          }
+        ]
+      },
+      {
+        "id": "fuqi-2",
+        "order": 2,
+        "title": "对折红纸",
+        "instruction": "将红纸左右对折，福字利用对称性剪出左半部分。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/></svg>",
+            "duration": 2000
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.1,
+              "y": 0.5
+            },
+            {
+              "x": 0.3,
+              "y": 0.5
+            },
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.5
+            },
+            {
+              "x": 0.9,
+              "y": 0.5
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "fuqi-3",
+        "order": 3,
+        "title": "剪出福字偏旁",
+        "instruction": "沿折痕一侧剪出福字左侧的示字旁，包括横、竖和撇画。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M25,40 L75,40 M50,40 L50,90 M50,90 L30,120 M50,90 L70,120' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='2'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M25,40 L75,40 M50,40 L50,90 M50,90 L30,120 M50,90 L70,120' fill='none' stroke='#fff' stroke-width='2'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.15,
+              "y": 0.2
+            },
+            {
+              "x": 0.35,
+              "y": 0.2
+            },
+            {
+              "x": 0.25,
+              "y": 0.35
+            },
+            {
+              "x": 0.2,
+              "y": 0.55
+            },
+            {
+              "x": 0.15,
+              "y": 0.45
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "fuqi-4",
+        "order": 4,
+        "title": "剪出福字右半部",
+        "instruction": "继续剪出福字右侧的一口田结构，注意口字的方形和田字的内部分割。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M25,40 L75,40 M50,40 L50,90 M50,90 L30,120 M50,90 L70,120' fill='none' stroke='#fff' stroke-width='2'/><rect x='30' y='130' width='40' height='30' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/><line x1='50' y1='130' x2='50' y2='160' stroke='#fff' stroke-dasharray='3,3' stroke-width='1'/><line x1='30' y1='145' x2='70' y2='145' stroke='#fff' stroke-dasharray='3,3' stroke-width='1'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M25,40 L75,40 M50,40 L50,90 M50,90 L30,120 M50,90 L70,120' fill='none' stroke='#fff' stroke-width='2'/><rect x='30' y='130' width='40' height='30' fill='none' stroke='#fff' stroke-width='1.5'/><line x1='50' y1='130' x2='50' y2='160' stroke='#fff' stroke-width='1'/><line x1='30' y1='145' x2='70' y2='145' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.65
+            },
+            {
+              "x": 0.35,
+              "y": 0.65
+            },
+            {
+              "x": 0.35,
+              "y": 0.8
+            },
+            {
+              "x": 0.2,
+              "y": 0.8
+            },
+            {
+              "x": 0.2,
+              "y": 0.65
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "fuqi-5",
+        "order": 5,
+        "title": "展开福字",
+        "instruction": "展开对折的红纸，完整的福字图案呈现，可倒贴寓意福到了。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><path d='M30,40 L70,40 M50,40 L50,90 M50,90 L30,120 M50,90 L70,120 M130,40 L170,40 M150,40 L150,90 M150,90 L130,120 M150,90 L170,120' fill='none' stroke='#fff' stroke-width='2'/><rect x='30' y='130' width='40' height='30' fill='none' stroke='#fff' stroke-width='1.5'/><rect x='130' y='130' width='40' height='30' fill='none' stroke='#fff' stroke-width='1.5'/></svg>",
+            "duration": 3000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intermediate-tuanyuan",
+    "name": "团花剪纸",
+    "difficulty": "intermediate",
+    "description": "学习多折法制作圆形团花，掌握中心对称的剪裁技法，创作寓意团圆美满的团花作品。",
+    "coverImage": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E5%89%AA%E7%BA%B8%E5%9B%A2%E8%8A%B1%E5%9C%86%E5%BD%A2%E7%BA%A2%E8%89%B2%E4%BC%A0%E7%BB%9F%E5%A4%9A%E6%8A%98&image_size=square",
+    "steps": [
+      {
+        "id": "tuanyuan-1",
+        "order": 1,
+        "title": "准备圆形红纸",
+        "instruction": "取一张圆形红纸，平铺桌面，团花需要圆形纸张。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><circle cx='100' cy='100' r='80' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/></svg>",
+            "duration": 2000
+          }
+        ]
+      },
+      {
+        "id": "tuanyuan-2",
+        "order": 2,
+        "title": "三次对折",
+        "instruction": "将圆形纸先对折成半圆，再对折成四分之一扇形，第三次对折成八分之一扇形。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M20,100 A80,80 0 0,1 180,100 Z' fill='#c0392b' stroke='#922b21' stroke-width='2'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L20,100 A80,80 0 0,1 100,20 Z' fill='#922b21' stroke='#7b241c' stroke-width='2'/></svg>",
+            "duration": 2200
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L100,20 A80,80 0 0,1 157,60 Z' fill='#7b241c' stroke='#5b1a12' stroke-width='2'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "x": 0.5,
+              "y": 0.3
+            },
+            {
+              "x": 0.6,
+              "y": 0.2
+            },
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.35
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "tuanyuan-3",
+        "order": 3,
+        "title": "剪出外缘花纹",
+        "instruction": "在扇形外缘剪出波浪形和尖角形交替的花边图案。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L100,20 A80,80 0 0,1 157,60 Z' fill='#7b241c' stroke='#5b1a12' stroke-width='2'/><path d='M115,35 Q120,25 130,30 Q135,22 145,28 Q148,35 155,38' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L100,20 A80,80 0 0,1 157,60 Z' fill='#7b241c' stroke='#5b1a12' stroke-width='2'/><path d='M115,35 Q120,25 130,30 Q135,22 145,28 Q148,35 155,38' fill='#922b21' stroke='#fff' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.55,
+              "y": 0.15
+            },
+            {
+              "x": 0.62,
+              "y": 0.12
+            },
+            {
+              "x": 0.7,
+              "y": 0.14
+            },
+            {
+              "x": 0.75,
+              "y": 0.18
+            },
+            {
+              "x": 0.65,
+              "y": 0.2
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "tuanyuan-4",
+        "order": 4,
+        "title": "剪出内部镂空",
+        "instruction": "在扇形内部剪出菱形和小圆镂空，增加团花的层次感。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L100,20 A80,80 0 0,1 157,60 Z' fill='#7b241c' stroke='#5b1a12' stroke-width='2'/><path d='M115,35 Q120,25 130,30 Q135,22 145,28 Q148,35 155,38' fill='#922b21' stroke='#fff' stroke-width='1.5'/><path d='M120,55 L130,50 L135,60 L125,65 Z' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L100,20 A80,80 0 0,1 157,60 Z' fill='#7b241c' stroke='#5b1a12' stroke-width='2'/><path d='M115,35 Q120,25 130,30 Q135,22 145,28 Q148,35 155,38' fill='#922b21' stroke='#fff' stroke-width='1.5'/><path d='M120,55 L130,50 L135,60 L125,65 Z' fill='#e74c3c' stroke='#fff' stroke-width='1'/><circle cx='125' cy='80' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.6,
+              "y": 0.3
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.68,
+              "y": 0.3
+            },
+            {
+              "x": 0.63,
+              "y": 0.35
+            },
+            {
+              "x": 0.6,
+              "y": 0.3
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "tuanyuan-5",
+        "order": 5,
+        "title": "展开团花",
+        "instruction": "小心逐层展开八折的纸张，一幅精美的圆形团花呈现在眼前，图案八面对称。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L100,20 A80,80 0 0,1 157,60 Z' fill='#7b241c' stroke='#5b1a12' stroke-width='2'/><path d='M115,35 Q120,25 130,30 Q135,22 145,28 Q148,35 155,38' fill='#922b21' stroke='#fff' stroke-width='1'/><path d='M120,55 L130,50 L135,60 L125,65 Z' fill='#e74c3c' stroke='#fff' stroke-width='1'/><circle cx='125' cy='80' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><circle cx='100' cy='100' r='80' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><circle cx='100' cy='100' r='10' fill='#fff'/><circle cx='100' cy='45' r='8' fill='#fff'/><circle cx='139' cy='67' r='8' fill='#fff'/><circle cx='139' cy='133' r='8' fill='#fff'/><circle cx='100' cy='155' r='8' fill='#fff'/><circle cx='61' cy='133' r='8' fill='#fff'/><circle cx='61' cy='67' r='8' fill='#fff'/></svg>",
+            "duration": 3500
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intermediate-lianpeng",
+    "name": "莲蓬图案",
+    "difficulty": "intermediate",
+    "description": "学习组合折剪法制作莲蓬图案，掌握花瓣与莲子的组合剪裁技法，创作清雅的莲蓬作品。",
+    "coverImage": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E5%89%AA%E7%BA%B8%E8%8E%B2%E8%93%AC%E5%9B%BE%E6%A1%88%E7%BA%A2%E8%89%B2%E7%BB%84%E5%90%88%E6%8A%98%E5%89%AA&image_size=square",
+    "steps": [
+      {
+        "id": "lianpeng-1",
+        "order": 1,
+        "title": "准备红纸",
+        "instruction": "取一张正方形红纸，正面朝下放置在桌面上。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><line x1='100' y1='20' x2='100' y2='180' stroke='#fff' stroke-dasharray='5,5'/></svg>",
+            "duration": 2000
+          }
+        ]
+      },
+      {
+        "id": "lianpeng-2",
+        "order": 2,
+        "title": "上下对折",
+        "instruction": "将红纸上下对折，莲蓬图案使用上下对称剪法。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='80' fill='#c0392b' stroke='#922b21' stroke-width='2'/></svg>",
+            "duration": 2000
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.3
+            },
+            {
+              "x": 0.4,
+              "y": 0.3
+            },
+            {
+              "x": 0.6,
+              "y": 0.3
+            },
+            {
+              "x": 0.8,
+              "y": 0.3
+            },
+            {
+              "x": 0.9,
+              "y": 0.3
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "lianpeng-3",
+        "order": 3,
+        "title": "剪出莲蓬轮廓",
+        "instruction": "沿折痕一侧剪出莲蓬的半圆形轮廓和莲蓬顶部的弧线。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='80' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M50,100 Q50,40 100,35 Q150,40 150,100' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='2'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='80' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M50,100 Q50,40 100,35 Q150,40 150,100' fill='#e74c3c' stroke='#fff' stroke-width='2'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.5
+            },
+            {
+              "x": 0.35,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.2
+            },
+            {
+              "x": 0.65,
+              "y": 0.3
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "lianpeng-4",
+        "order": 4,
+        "title": "剪出莲子镂空",
+        "instruction": "在莲蓬内部剪出圆形莲子镂空，排列成三角阵型。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='80' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M50,100 Q50,40 100,35 Q150,40 150,100' fill='#e74c3c' stroke='#fff' stroke-width='2'/><circle cx='90' cy='55' r='5' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1'/><circle cx='110' cy='55' r='5' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1'/><circle cx='100' cy='72' r='5' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='80' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M50,100 Q50,40 100,35 Q150,40 150,100' fill='#e74c3c' stroke='#fff' stroke-width='2'/><circle cx='90' cy='55' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/><circle cx='110' cy='55' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/><circle cx='100' cy='72' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.3
+            },
+            {
+              "x": 0.55,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.4
+            },
+            {
+              "x": 0.42,
+              "y": 0.38
+            },
+            {
+              "x": 0.5,
+              "y": 0.32
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "lianpeng-5",
+        "order": 5,
+        "title": "剪出花瓣装饰",
+        "instruction": "在莲蓬底部剪出花瓣形状的装饰边，增添莲蓬的层次感。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='80' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M50,100 Q50,40 100,35 Q150,40 150,100' fill='#e74c3c' stroke='#fff' stroke-width='2'/><circle cx='90' cy='55' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/><circle cx='110' cy='55' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/><circle cx='100' cy='72' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/><path d='M65,95 Q70,88 75,95 Q80,88 85,95' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='80' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M50,100 Q50,40 100,35 Q150,40 150,100' fill='#e74c3c' stroke='#fff' stroke-width='2'/><circle cx='90' cy='55' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/><circle cx='110' cy='55' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/><circle cx='100' cy='72' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/><path d='M65,95 Q70,88 75,95 Q80,88 85,95' fill='#e74c3c' stroke='#fff' stroke-width='1'/><path d='M115,95 Q120,88 125,95 Q130,88 135,95' fill='#e74c3c' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.48
+            },
+            {
+              "x": 0.38,
+              "y": 0.44
+            },
+            {
+              "x": 0.42,
+              "y": 0.48
+            },
+            {
+              "x": 0.45,
+              "y": 0.44
+            },
+            {
+              "x": 0.48,
+              "y": 0.48
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "lianpeng-6",
+        "order": 6,
+        "title": "展开莲蓬",
+        "instruction": "小心展开对折的红纸，完整的莲蓬图案呈现在眼前，莲子与花瓣上下对称。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><circle cx='90' cy='55' r='5' fill='#fff'/><circle cx='110' cy='55' r='5' fill='#fff'/><circle cx='100' cy='72' r='5' fill='#fff'/><circle cx='90' cy='145' r='5' fill='#fff'/><circle cx='110' cy='145' r='5' fill='#fff'/><circle cx='100' cy='128' r='5' fill='#fff'/><path d='M65,95 Q70,88 75,95 Q80,88 85,95 M115,95 Q120,88 125,95 Q130,88 135,95' fill='none' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 3000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intermediate-xiangyun",
+    "name": "祥云纹样",
+    "difficulty": "intermediate",
+    "description": "学习弧线剪裁技法制作祥云纹样，掌握连续弧线和回旋曲线的剪裁方法。",
+    "coverImage": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E5%89%AA%E7%BA%B8%E7%A5%A5%E4%BA%91%E7%BA%B9%E6%A0%B7%E7%BA%A2%E8%89%B2%E5%BC%A7%E7%BA%BF&image_size=square",
+    "steps": [
+      {
+        "id": "xiangyun-1",
+        "order": 1,
+        "title": "准备红纸",
+        "instruction": "取一张正方形红纸，平铺桌面。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/></svg>",
+            "duration": 2000
+          }
+        ]
+      },
+      {
+        "id": "xiangyun-2",
+        "order": 2,
+        "title": "对折红纸",
+        "instruction": "将红纸左右对折，祥云纹样使用对称剪法。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/></svg>",
+            "duration": 2000
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.1,
+              "y": 0.5
+            },
+            {
+              "x": 0.3,
+              "y": 0.5
+            },
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.5
+            },
+            {
+              "x": 0.9,
+              "y": 0.5
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "xiangyun-3",
+        "order": 3,
+        "title": "剪出祥云外弧",
+        "instruction": "沿折痕一侧剪出祥云的外层弧线，形成螺旋状云头。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,50 Q60,50 50,80 Q40,110 60,120 Q80,130 100,110' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='2'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,50 Q60,50 50,80 Q40,110 60,120 Q80,130 100,110' fill='#e74c3c' stroke='#fff' stroke-width='2'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.25
+            },
+            {
+              "x": 0.35,
+              "y": 0.28
+            },
+            {
+              "x": 0.25,
+              "y": 0.4
+            },
+            {
+              "x": 0.28,
+              "y": 0.55
+            },
+            {
+              "x": 0.5,
+              "y": 0.5
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "xiangyun-4",
+        "order": 4,
+        "title": "剪出内层回旋",
+        "instruction": "在祥云内部剪出回旋弧线，形成云纹的内层结构。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,50 Q60,50 50,80 Q40,110 60,120 Q80,130 100,110' fill='#e74c3c' stroke='#fff' stroke-width='2'/><path d='M80,70 Q65,75 60,90 Q55,105 70,105' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,50 Q60,50 50,80 Q40,110 60,120 Q80,130 100,110' fill='#e74c3c' stroke='#fff' stroke-width='2'/><path d='M80,70 Q65,75 60,90 Q55,105 70,105' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.4,
+              "y": 0.35
+            },
+            {
+              "x": 0.33,
+              "y": 0.38
+            },
+            {
+              "x": 0.3,
+              "y": 0.45
+            },
+            {
+              "x": 0.33,
+              "y": 0.52
+            },
+            {
+              "x": 0.38,
+              "y": 0.48
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "xiangyun-5",
+        "order": 5,
+        "title": "剪出云尾",
+        "instruction": "在云头下方剪出飘逸的云尾线条，完成祥云纹样。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,50 Q60,50 50,80 Q40,110 60,120 Q80,130 100,110' fill='#e74c3c' stroke='#fff' stroke-width='2'/><path d='M80,70 Q65,75 60,90 Q55,105 70,105' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/><path d='M60,120 Q50,140 55,160' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,50 Q60,50 50,80 Q40,110 60,120 Q80,130 100,110' fill='#e74c3c' stroke='#fff' stroke-width='2'/><path d='M80,70 Q65,75 60,90 Q55,105 70,105' fill='#e74c3c' stroke='#fff' stroke-width='1.5'/><path d='M60,120 Q50,140 55,160' fill='none' stroke='#fff' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.6
+            },
+            {
+              "x": 0.28,
+              "y": 0.7
+            },
+            {
+              "x": 0.26,
+              "y": 0.8
+            },
+            {
+              "x": 0.25,
+              "y": 0.85
+            },
+            {
+              "x": 0.24,
+              "y": 0.9
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "xiangyun-6",
+        "order": 6,
+        "title": "展开祥云",
+        "instruction": "小心展开对折的红纸，一对对称的祥云纹样飘逸呈现。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><path d='M100,50 Q60,50 50,80 Q40,110 60,120 Q80,130 100,110' fill='#fff' stroke='#c0392b' stroke-width='1'/><path d='M100,50 Q140,50 150,80 Q160,110 140,120 Q120,130 100,110' fill='#fff' stroke='#c0392b' stroke-width='1'/><path d='M60,120 Q50,140 55,160 M140,120 Q150,140 145,160' fill='none' stroke='#fff' stroke-width='1.5'/></svg>",
+            "duration": 3000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intermediate-baoxiang",
+    "name": "宝相花纹",
+    "difficulty": "intermediate",
+    "description": "学习多折镂空组合技法制作宝相花纹，掌握多层花瓣与中心纹样的组合剪裁。",
+    "coverImage": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E5%89%AA%E7%BA%B8%E5%AE%9D%E7%9B%B8%E8%8A%B1%E7%BA%B9%E7%BA%A2%E8%89%B2%E5%A4%9A%E6%8A%98%E9%95%82%E7%A9%BA&image_size=square",
+    "steps": [
+      {
+        "id": "baoxiang-1",
+        "order": 1,
+        "title": "准备圆形红纸",
+        "instruction": "取一张圆形红纸，平铺桌面。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><circle cx='100' cy='100' r='80' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/></svg>",
+            "duration": 2000
+          }
+        ]
+      },
+      {
+        "id": "baoxiang-2",
+        "order": 2,
+        "title": "六折折叠",
+        "instruction": "将圆形纸先对折，再三等分折叠成六层扇形。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M20,100 A80,80 0 0,1 180,100 Z' fill='#c0392b' stroke='#922b21' stroke-width='2'/></svg>",
+            "duration": 2000
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L20,100 A80,80 0 0,1 100,20 Z' fill='#922b21' stroke='#7b241c' stroke-width='2'/></svg>",
+            "duration": 2200
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L100,20 A80,80 0 0,1 140,30 Z' fill='#7b241c' stroke='#5b1a12' stroke-width='2'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "x": 0.5,
+              "y": 0.3
+            },
+            {
+              "x": 0.6,
+              "y": 0.15
+            },
+            {
+              "x": 0.55,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.35
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "baoxiang-3",
+        "order": 3,
+        "title": "剪出外层花瓣",
+        "instruction": "在扇形外缘剪出圆弧花瓣轮廓，形成宝相花的外层花瓣。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L100,20 A80,80 0 0,1 140,30 Z' fill='#7b241c' stroke='#5b1a12' stroke-width='2'/><path d='M110,30 Q120,20 130,35' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L100,20 A80,80 0 0,1 140,30 Z' fill='#7b241c' stroke='#5b1a12' stroke-width='2'/><path d='M110,30 Q120,20 130,35' fill='#922b21' stroke='#fff' stroke-width='1.5'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.55,
+              "y": 0.15
+            },
+            {
+              "x": 0.6,
+              "y": 0.1
+            },
+            {
+              "x": 0.65,
+              "y": 0.15
+            },
+            {
+              "x": 0.6,
+              "y": 0.2
+            },
+            {
+              "x": 0.55,
+              "y": 0.15
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "baoxiang-4",
+        "order": 4,
+        "title": "剪出内层镂空",
+        "instruction": "在花瓣内部剪出小圆和菱形镂空，形成宝相花的层次感。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L100,20 A80,80 0 0,1 140,30 Z' fill='#7b241c' stroke='#5b1a12' stroke-width='2'/><path d='M110,30 Q120,20 130,35' fill='#922b21' stroke='#fff' stroke-width='1.5'/><circle cx='115' cy='55' r='5' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1'/><path d='M110,75 L118,70 L122,80 L114,85 Z' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L100,20 A80,80 0 0,1 140,30 Z' fill='#7b241c' stroke='#5b1a12' stroke-width='2'/><path d='M110,30 Q120,20 130,35' fill='#922b21' stroke='#fff' stroke-width='1.5'/><circle cx='115' cy='55' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/><path d='M110,75 L118,70 L122,80 L114,85 Z' fill='#e74c3c' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.55,
+              "y": 0.28
+            },
+            {
+              "x": 0.59,
+              "y": 0.25
+            },
+            {
+              "x": 0.61,
+              "y": 0.3
+            },
+            {
+              "x": 0.57,
+              "y": 0.35
+            },
+            {
+              "x": 0.55,
+              "y": 0.28
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "baoxiang-5",
+        "order": 5,
+        "title": "剪出中心纹样",
+        "instruction": "在扇形靠近折痕处剪出中心的花蕊纹样。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L100,20 A80,80 0 0,1 140,30 Z' fill='#7b241c' stroke='#5b1a12' stroke-width='2'/><path d='M110,30 Q120,20 130,35' fill='#922b21' stroke='#fff' stroke-width='1.5'/><circle cx='115' cy='55' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/><path d='M110,75 L118,70 L122,80 L114,85 Z' fill='#e74c3c' stroke='#fff' stroke-width='1'/><circle cx='105' cy='90' r='4' fill='none' stroke='#fff' stroke-dasharray='2,2' stroke-width='1'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><path d='M100,100 L100,20 A80,80 0 0,1 140,30 Z' fill='#7b241c' stroke='#5b1a12' stroke-width='2'/><path d='M110,30 Q120,20 130,35' fill='#922b21' stroke='#fff' stroke-width='1.5'/><circle cx='115' cy='55' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/><path d='M110,75 L118,70 L122,80 L114,85 Z' fill='#e74c3c' stroke='#fff' stroke-width='1'/><circle cx='105' cy='90' r='4' fill='#e74c3c' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.45
+            },
+            {
+              "x": 0.55,
+              "y": 0.43
+            },
+            {
+              "x": 0.55,
+              "y": 0.47
+            },
+            {
+              "x": 0.52,
+              "y": 0.48
+            },
+            {
+              "x": 0.52,
+              "y": 0.45
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "baoxiang-6",
+        "order": 6,
+        "title": "展开宝相花",
+        "instruction": "小心逐层展开六折的纸张，一朵六瓣宝相花纹华丽呈现，层次丰富。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><circle cx='100' cy='100' r='80' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><circle cx='100' cy='100' r='12' fill='#fff'/><circle cx='100' cy='35' r='8' fill='#fff'/><circle cx='156' cy='67' r='8' fill='#fff'/><circle cx='156' cy='133' r='8' fill='#fff'/><circle cx='100' cy='165' r='8' fill='#fff'/><circle cx='44' cy='133' r='8' fill='#fff'/><circle cx='44' cy='67' r='8' fill='#fff'/></svg>",
+            "duration": 3500
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intermediate-longwen",
+    "name": "龙纹剪纸",
+    "difficulty": "intermediate",
+    "description": "学习复杂对称图案的剪裁技法制作龙纹，掌握曲线与直线的组合以及细节镂空技巧。",
+    "coverImage": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E5%89%AA%E7%BA%B8%E9%BE%99%E7%BA%B9%E5%A4%8D%E6%9D%82%E5%AF%B9%E7%A7%B0%E7%BA%A2%E8%89%B2&image_size=square",
+    "steps": [
+      {
+        "id": "longwen-1",
+        "order": 1,
+        "title": "准备红纸",
+        "instruction": "取一张正方形红纸，正面朝下放置在桌面上。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/></svg>",
+            "duration": 2000
+          }
+        ]
+      },
+      {
+        "id": "longwen-2",
+        "order": 2,
+        "title": "左右对折",
+        "instruction": "将红纸左右对折，龙纹使用对称剪法。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/></svg>",
+            "duration": 2000
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.1,
+              "y": 0.5
+            },
+            {
+              "x": 0.3,
+              "y": 0.5
+            },
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.5
+            },
+            {
+              "x": 0.9,
+              "y": 0.5
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "longwen-3",
+        "order": 3,
+        "title": "剪出龙身曲线",
+        "instruction": "沿折痕一侧剪出龙身的S形曲线轮廓，包括龙头和龙尾。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,30 Q60,40 50,70 Q40,100 65,110 Q90,120 55,150 Q40,165 60,175' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='2'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,30 Q60,40 50,70 Q40,100 65,110 Q90,120 55,150 Q40,165 60,175' fill='#e74c3c' stroke='#fff' stroke-width='2'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.15
+            },
+            {
+              "x": 0.35,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.4
+            },
+            {
+              "x": 0.32,
+              "y": 0.55
+            },
+            {
+              "x": 0.5,
+              "y": 0.6
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "longwen-4",
+        "order": 4,
+        "title": "剪出龙头细节",
+        "instruction": "在龙头位置剪出龙角、龙眼和龙嘴的细节镂空。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,30 Q60,40 50,70 Q40,100 65,110 Q90,120 55,150 Q40,165 60,175' fill='#e74c3c' stroke='#fff' stroke-width='2'/><path d='M80,35 L75,25 M85,40 L90,30' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='1.5'/><circle cx='70' cy='50' r='5' fill='none' stroke='#fff' stroke-dasharray='2,2' stroke-width='1'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,30 Q60,40 50,70 Q40,100 65,110 Q90,120 55,150 Q40,165 60,175' fill='#e74c3c' stroke='#fff' stroke-width='2'/><path d='M80,35 L75,25 M85,40 L90,30' fill='none' stroke='#fff' stroke-width='1.5'/><circle cx='70' cy='50' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.4,
+              "y": 0.18
+            },
+            {
+              "x": 0.38,
+              "y": 0.12
+            },
+            {
+              "x": 0.42,
+              "y": 0.15
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.38,
+              "y": 0.22
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "longwen-5",
+        "order": 5,
+        "title": "剪出龙鳞纹",
+        "instruction": "在龙身上剪出半圆形龙鳞纹和背鳍装饰。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,30 Q60,40 50,70 Q40,100 65,110 Q90,120 55,150 Q40,165 60,175' fill='#e74c3c' stroke='#fff' stroke-width='2'/><path d='M80,35 L75,25 M85,40 L90,30' fill='none' stroke='#fff' stroke-width='1.5'/><circle cx='70' cy='50' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/><path d='M55,75 Q60,70 65,75 M60,95 Q65,90 70,95' fill='none' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,30 Q60,40 50,70 Q40,100 65,110 Q90,120 55,150 Q40,165 60,175' fill='#e74c3c' stroke='#fff' stroke-width='2'/><path d='M80,35 L75,25 M85,40 L90,30' fill='none' stroke='#fff' stroke-width='1.5'/><circle cx='70' cy='50' r='5' fill='#e74c3c' stroke='#fff' stroke-width='1'/><path d='M55,75 Q60,70 65,75 M60,95 Q65,90 70,95 M55,135 Q60,130 65,135' fill='none' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.38
+            },
+            {
+              "x": 0.32,
+              "y": 0.35
+            },
+            {
+              "x": 0.35,
+              "y": 0.38
+            },
+            {
+              "x": 0.3,
+              "y": 0.48
+            },
+            {
+              "x": 0.33,
+              "y": 0.45
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "longwen-6",
+        "order": 6,
+        "title": "展开龙纹",
+        "instruction": "小心展开对折的红纸，一条威武的对称龙纹图案完整呈现。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><path d='M100,30 Q60,40 50,70 Q40,100 65,110 Q90,120 55,150 Q40,165 60,175 M100,30 Q140,40 150,70 Q160,100 135,110 Q110,120 145,150 Q160,165 140,175' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><circle cx='70' cy='50' r='5' fill='#e74c3c' stroke='#c0392b' stroke-width='1'/><circle cx='130' cy='50' r='5' fill='#e74c3c' stroke='#c0392b' stroke-width='1'/></svg>",
+            "duration": 3000
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "intermediate-ruyi",
+    "name": "如意纹样",
+    "difficulty": "intermediate",
+    "description": "学习S型曲线剪裁技法制作如意纹样，掌握连续回旋曲线和对称云头的剪裁方法。",
+    "coverImage": "https://trae-api-cn.mchost.guru/api/ide/v1/text_to_image?prompt=%E5%89%AA%E7%BA%B8%E5%A6%82%E6%84%8F%E7%BA%B9%E6%A0%B7S%E5%9E%8B%E6%9B%B2%E7%BA%BF%E7%BA%A2%E8%89%B2&image_size=square",
+    "steps": [
+      {
+        "id": "ruyi-1",
+        "order": 1,
+        "title": "准备红纸",
+        "instruction": "取一张正方形红纸，正面朝下放置在桌面上。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/></svg>",
+            "duration": 2000
+          }
+        ]
+      },
+      {
+        "id": "ruyi-2",
+        "order": 2,
+        "title": "左右对折",
+        "instruction": "将红纸左右对折，如意纹样使用对称剪法。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/></svg>",
+            "duration": 2000
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.1,
+              "y": 0.5
+            },
+            {
+              "x": 0.3,
+              "y": 0.5
+            },
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.5
+            },
+            {
+              "x": 0.9,
+              "y": 0.5
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "ruyi-3",
+        "order": 3,
+        "title": "剪出如意头部",
+        "instruction": "沿折痕一侧剪出如意的云头部分，形成心形或蘑菇形轮廓。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,40 Q60,40 50,65 Q45,85 65,85 Q85,85 100,70' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='2'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,40 Q60,40 50,65 Q45,85 65,85 Q85,85 100,70' fill='#e74c3c' stroke='#fff' stroke-width='2'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.2
+            },
+            {
+              "x": 0.35,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.43
+            },
+            {
+              "x": 0.5,
+              "y": 0.35
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "ruyi-4",
+        "order": 4,
+        "title": "剪出S型柄部",
+        "instruction": "从如意头部向下剪出S型曲线的柄部，线条流畅自然。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,40 Q60,40 50,65 Q45,85 65,85 Q85,85 100,70' fill='#e74c3c' stroke='#fff' stroke-width='2'/><path d='M65,85 Q55,100 60,120 Q65,140 55,160' fill='none' stroke='#fff' stroke-dasharray='3,3' stroke-width='2'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,40 Q60,40 50,65 Q45,85 65,85 Q85,85 100,70' fill='#e74c3c' stroke='#fff' stroke-width='2'/><path d='M65,85 Q55,100 60,120 Q65,140 55,160' fill='#e74c3c' stroke='#fff' stroke-width='2'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.43
+            },
+            {
+              "x": 0.28,
+              "y": 0.55
+            },
+            {
+              "x": 0.3,
+              "y": 0.65
+            },
+            {
+              "x": 0.28,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.85
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "ruyi-5",
+        "order": 5,
+        "title": "剪出云头镂空",
+        "instruction": "在如意云头内部剪出小圆和弧线镂空装饰。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,40 Q60,40 50,65 Q45,85 65,85 Q85,85 100,70' fill='#e74c3c' stroke='#fff' stroke-width='2'/><path d='M65,85 Q55,100 60,120 Q65,140 55,160' fill='#e74c3c' stroke='#fff' stroke-width='2'/><circle cx='65' cy='58' r='6' fill='none' stroke='#fff' stroke-dasharray='2,2' stroke-width='1'/></svg>",
+            "duration": 2500
+          },
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='80' height='160' fill='#c0392b' stroke='#922b21' stroke-width='2'/><path d='M100,40 Q60,40 50,65 Q45,85 65,85 Q85,85 100,70' fill='#e74c3c' stroke='#fff' stroke-width='2'/><path d='M65,85 Q55,100 60,120 Q65,140 55,160' fill='#e74c3c' stroke='#fff' stroke-width='2'/><circle cx='65' cy='58' r='6' fill='#e74c3c' stroke='#fff' stroke-width='1'/></svg>",
+            "duration": 2500
+          }
+        ],
+        "practicePath": {
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.26
+            },
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.32,
+              "y": 0.32
+            },
+            {
+              "x": 0.32,
+              "y": 0.28
+            }
+          ],
+          "tolerance": 0.25
+        }
+      },
+      {
+        "id": "ruyi-6",
+        "order": 6,
+        "title": "展开如意纹",
+        "instruction": "小心展开对折的红纸，一对对称的如意纹样优雅呈现，S型曲线流畅自然。",
+        "animationFrames": [
+          {
+            "svgData": "<svg viewBox='0 0 200 200'><rect x='20' y='20' width='160' height='160' fill='#e74c3c' stroke='#c0392b' stroke-width='2'/><path d='M100,40 Q60,40 50,65 Q45,85 65,85 Q85,85 100,70 M100,40 Q140,40 150,65 Q155,85 135,85 Q115,85 100,70' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><path d='M65,85 Q55,100 60,120 Q65,140 55,160 M135,85 Q145,100 140,120 Q135,140 145,160' fill='#fff' stroke='#c0392b' stroke-width='1.5'/><circle cx='65' cy='58' r='6' fill='#e74c3c' stroke='#c0392b' stroke-width='1'/><circle cx='135' cy='58' r='6' fill='#e74c3c' stroke='#c0392b' stroke-width='1'/></svg>",
+            "duration": 3000
+          }
+        ]
+      }
+    ]
+  }
+]
